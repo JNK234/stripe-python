@@ -1,0 +1,3 @@
+Updated [stripe/params/_payment_intent_confirm_params.py](/var/folders/zc/vmpmq9_d5yl4rdgmklr_48m00000gn/T/kyn-cd450ac4-15a0-4442-a210-f762a8d0e1b2/JNK234_stripe-python/stripe/params/_payment_intent_confirm_params.py) with a single literal addition: `"ledger_vault"` was added to the `PaymentIntentConfirmParamsPaymentMethodData.type` `Literal[...]` list.
+
+No other files were touched, and no tests were added or run.

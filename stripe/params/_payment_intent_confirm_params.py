@@ -704,6 +704,7 @@ class PaymentIntentConfirmParamsPaymentMethodData(TypedDict):
         "swish",
         "twint",
         "upi",
+        "ledger_vault",
         "us_bank_account",
         "wechat_pay",
         "zip",
